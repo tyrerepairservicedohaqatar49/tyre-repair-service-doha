@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tyrerepairservicedohaqatar49.github.io/tyre-repair-service-doha/sitemap.xml
